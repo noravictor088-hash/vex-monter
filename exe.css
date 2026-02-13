@@ -1,0 +1,139 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    gap: 1rem;
+
+}
+
+
+.vex{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+
+
+header{
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-bottom: 20px;
+
+}
+
+
+header h1{
+    margin-bottom: 16px;
+
+}
+
+
+header p{
+    font-size: 16px;
+}
+
+
+.kay{
+    display: flex;
+    flex: 1;
+    gap: 2rem;
+    margin-top: 20px;
+
+}
+
+
+.kay p{
+    font-weight: bold;
+}
+
+.menu{
+    display: flex;
+    background-color: #ecf0f1;
+    width: 30%;
+    padding: 20px;
+    margin-right: 1px;
+    margin-left: 20px;
+    gap: 2rem;
+    flex-direction: column;
+    box-sizing: border-box;
+    border-radius: 8px;
+}
+
+.menu ul{
+    text-align: none;
+    font-weight: bold;
+
+}
+
+.menu ul li {
+    margin: 10px 0;
+    margin-left: 30px;
+
+}
+
+.menu ul li a{
+    text-decoration: none;
+    color: #2c3e50;
+    font-weight: bold;
+}
+
+
+.conteudo{
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1 );
+    margin-left: 1px;
+    margin-right: 20px;
+    flex-grow: 2;
+    flex-shrink: 0;
+
+}
+
+.conteudo h2{
+    margin-bottom: 10px;
+    
+} 
+
+.cards{
+    display: flex;
+    gap: 20xp;
+    margin-top: 20px;
+
+}
+
+.card{
+    background-color:#3498db;
+    color: white;
+    padding: 20px;
+    margin: 0 12px;
+    text-align: center;
+    justify-content: center;
+    flex: 1;
+    display: flex;
+    gap: 1rem;
+    min-width: 100px;
+    border-radius: 8px;
+
+}
+
+footer{
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+
+
+}
